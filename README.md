@@ -1,2 +1,1 @@
-# javascript-practice
-hi
+hlo
